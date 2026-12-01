@@ -4,7 +4,7 @@
 **Beitragstyp:** Praxisbeitrag (Post, ~1.600 Zeichen)
 **Status:** fertig, nicht veröffentlicht — erst nach dem Artikel vom 01.12. posten (Teaser)
 **Strang:** A — Struktur und Grundierung vor Statistik (Thema 6)
-**Anschluss:** Zahlen zum Artikel vom 25.11.2026 („Wo endet die Skalierung des KI-Einsatzes im MBSE?")
+**Anschluss:** Zahlen zum Artikel vom 01.12.2026 („SE-Modell und Code: Der Vertrag ist der Treffpunkt“), dort nur die Summe 44 zu 27
 **Bild:** `channels/assets/2026-11-28-struktur-in-zahlen/struktur-in-zahlen--li-4x5.png` (1080×1350), Alt-Text in `recipe.json`
 **Zahlenbasis:** eine einzige — 48 eingebaute Fehler in 20 Verträgen. Keine weiteren Bezugsgrössen in den Text.
 
@@ -16,7 +16,7 @@ Zwei Testsätze, eine Spezifikation: einen schrieb mein KI-Agent, einen erzeugte
 
 Zwei Testsätze, eine Spezifikation: einen schrieb mein KI-Agent, einen erzeugte ein Generator. Von 48 Fehlern fand der Agent 27, der Generator 44.
 
-Letzte Woche habe ich hier geschrieben: Skalieren kann nur, wer das Prüfen genauso automatisiert wie das Erzeugen. Das war eine These. Hier ist die Messung.
+In meinem Artikel „SE-Modell und Code: Der Vertrag ist der Treffpunkt“ stand nur die Summe. Hier ist die Aufteilung.
 
 Der Aufbau: 20 Schnittstellen meiner Software, jede mit einem Vertrag — der Festlegung, welche Daten sie annimmt. In diese Verträge habe ich 48 Fehler eingebaut, mechanisch nach festen Regeln, die Liste vor dem ersten Durchlauf festgeschrieben. Dann zwei Prüfwege gegen dieselbe Festlegung: die Tests, die mein KI-Agent daraus geschrieben hat, und ein Generator ohne Sprachmodell, der die Prüfungen direkt aus dem Vertrag ableitet.
 
