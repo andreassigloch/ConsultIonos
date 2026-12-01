@@ -22,7 +22,7 @@ SE-Modell und Code: Der Vertrag ist der Treffpunkt
 
 ## Artikeltext
 
-Andreas Graf schreibt in seinem Artikel „Model Driven Software“: Nutze das Sprachmodell, um den Generator zu schreiben, nicht als Generator. Das war der Anstoß, die Frage, ob sich Code aus dem Modell erzeugen lässt, an meiner eigenen Anwendung für Modellierung und Code zu messen. Das Ergebnis war ein anderes als erwartet.
+Andreas Graf schreibt in seinem Artikel „Model Driven Software“: Nutze das Sprachmodell, um den Generator zu schreiben, nicht als Generator. Das war der Anstoß, an meiner eigenen Anwendung zu messen, ob sich Code aus dem Modell erzeugen lässt. Das Ergebnis war ein anderes als erwartet.
 
 **Kurze Antwort:** Der Versuch hat gezeigt, wo mein Modell die Schnittstellen zu ungenau beschreibt. Jetzt erzeuge ich aus dem Modell eine genaue, maschinenlesbare Schnittstellenbeschreibung und lasse daraus Prüfungen generieren. Sie laufen bei jeder Änderung und finden Fehler auf beiden Seiten: Code, der seinen Vertrag nicht einhält, und Stellen, an denen das Modell Lücken hat.
 
