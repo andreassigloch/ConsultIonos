@@ -11,6 +11,8 @@ Das Gegenstück ist `src/content/` — dort liegt, was Astro zu einer Seite mach
 ```
 channels/
 ├── README.md      dieses Dokument
+├── kommunikationsstrategie.md   Säulen, Publikum, Geldrang (bleibt im Repo)
+├── resonanz.md    eine Zeile je Veröffentlichung (bleibt im Repo)
 ├── linkedin/      LinkedIn-Posts
 └── assets/        fertige Post-Bilder, alle Varianten, recipe.json
 ```
