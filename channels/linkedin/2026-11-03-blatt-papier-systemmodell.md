@@ -2,7 +2,8 @@
 
 **Eigene Seite:** keine — Statement-Post, kein Artikel zum Thema vorhanden
 **Beitragstyp:** Praxisbeitrag
-**Status:** Entwurf, nicht eingeplant. Folgepost: `2026-11-09-sicher-mit-ki.md`
+**Status:** veröffentlicht (vom Autor am 01.12.2026 bestätigt, Datum und Link nicht erfasst)
+**Strang:** A — Struktur und Grundierung vor Statistik (Needs-Frage 23)
 **Bild:** `channels/assets/2026-11-01-blatt-papier/blatt-papier--li-4x5.png`
 
 ## Post-Text (Copy & Paste)
@@ -65,5 +66,5 @@ Ausgangsfassung, Render-Befehl und Alt-Text: `channels/assets/2026-11-01-blatt-p
 - [x] Bild erzeugt, Motiv-Ordner mit `recipe.json` angelegt
 - [ ] Post-Text kopiert
 - [ ] Bei LinkedIn eingeplant
-- [ ] Veröffentlicht
+- [x] Veröffentlicht
 - [ ] LinkedIn-URL hier eingetragen

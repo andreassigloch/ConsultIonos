@@ -2,7 +2,8 @@
 
 **Eigene Seite:** keine — Statement-Post, Fortsetzung von `2026-10-25-agent-kreditkarte-firewall.md`
 **Beitragstyp:** Praxisbeitrag
-**Status:** Entwurf, nicht eingeplant. Vorgänger: `2026-11-03-blatt-papier-systemmodell.md` (Das eine Blatt)
+**Status:** veröffentlicht (vom Autor am 01.12.2026 bestätigt, Datum und Link nicht erfasst)
+**Strang:** B — Verlässlicher Einsatz von Sprachmodellen
 **Bild:** `channels/assets/2026-11-09-sicher-mit-ki/sicher-mit-ki--li-4x5.png`
 
 ## Post-Text (Copy & Paste)
@@ -60,5 +61,5 @@ Jeder Punkt ist eine Anforderung im Systemmodell `immo-infra/docs/graph/immo-inf
 - [x] Bild erzeugt, Motiv-Ordner mit `recipe.json` angelegt
 - [ ] Post-Text kopiert
 - [ ] Bei LinkedIn eingeplant
-- [ ] Veröffentlicht
+- [x] Veröffentlicht
 - [ ] LinkedIn-URL hier eingetragen
