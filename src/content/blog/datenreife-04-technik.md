@@ -8,7 +8,7 @@ tags: ['Datenreife', 'Neo4j', 'SHACL', 'Ollama', 'Open Source', 'Tech Stack']
 series: 'Datenreife'
 draft: false
 type: 'blog'
-linkedinStatus: 'planned'
+linkedinStatus: 'draft'
 ---
 
 ## Leitprinzipien

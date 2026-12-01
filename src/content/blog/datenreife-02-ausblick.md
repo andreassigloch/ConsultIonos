@@ -8,7 +8,7 @@ tags: ['Datenreife', 'KI', 'Machine Learning', 'Graph Neural Networks']
 series: 'Datenreife'
 draft: false
 type: 'blog'
-linkedinStatus: 'planned'
+linkedinStatus: 'draft'
 ---
 
 ## Das Fundament Rückblick Stufe 1-5

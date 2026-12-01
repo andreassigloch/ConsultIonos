@@ -8,7 +8,7 @@ tags: ['Datenreife', 'KI', 'Strategie', 'Palantir', 'Google', 'Marktanalyse']
 series: 'Datenreife'
 draft: false
 type: 'blog'
-linkedinStatus: 'planned'
+linkedinStatus: 'draft'
 ---
 
 ## Die Realität hinter dem AI-Hype
