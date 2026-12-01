@@ -1,0 +1,21 @@
+{
+  "motiv": "communication-pillars",
+  "erstellt": "2026-11-29",
+  "zweck": "Interne Übersicht: die drei Kommunikations-Stränge und die Themen, die auf sie einzahlen. Kein Post-Bild.",
+  "quelle": "dev/Tagebuch/post-themen.md (Abschnitt Stränge und Themen 1-11, R1)",
+  "dateien": {
+    "communication-pillars.svg": "Quelle, 1600x1300, editierbar",
+    "communication-pillars-3200x2600.png": "Export, 2x"
+  },
+  "farben": {
+    "A": "#3E4808",
+    "B": "#68780E",
+    "C": "#9BAA47",
+    "grund": "#F5F6F0",
+    "text": "#151515",
+    "linie": "#CDD4A3"
+  },
+  "hinweis": "Format weicht bewusst von den Post-Formaten ab (kein 1080x1350). Soll die Grafik als Beitrag laufen, neu setzen als Karussellseite.",
+  "verwendet_in": [],
+  "stand": "2026-11-29, 17 Themen (6 Artikel, 11 Beitraege); A 7, B 5, C 5"
+}

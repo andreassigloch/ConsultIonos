@@ -1,0 +1,18 @@
+{
+  "motiv": "Funktionssicht Ebene 1 des Systemmodells immo-infra: drei Funktionen (Aufgabe ausführen, immo-cockpit, Betrieb), drei Beteiligte (Makler, Admin, Zeitplan); „Aufgabe ausführen“ aufgeklappt mit immo-gate und Claude und die zusammengefassten Flüsse; Titel „Wie funktioniert das Ding?“",
+  "quelle": "eigene HTML-Ausgangsfassung blatt-papier--src.html im Stil der Vorlage praxisfall; Inhalt aus immo-infra/docs/graph/immo-infra.graph.json, Stand 2026-11-09: Wurzel-Funktionen FUNC-task-ausfuehren, FUNC-tracking-release, FUNC-betrieb, Akteure ACTOR-ki-client, ACTOR-freigeber, ACTOR-admin, ACTOR-zeitplan, io-Flüsse auf Ebene 1 zusammengefasst; Fluss Betrieb → Aufgabe ausführen („Einstellung schreiben“) weggelassen; Akteure KI-Client und Freigeber im Bild zu „Makler“ zusammengelegt; „Task ausführen“ auf Ebene 2 aufgeklappt, gezeigt: Auf Ressourcen zugreifen (Gate), Anwendung rechnen + Modell aufrufen (Claude); „Tracking & Release“ heißt im Bild immo-cockpit (3 von 4 Teilfunktionen in MOD-cockpit), das Gate heißt immo-gate (MOD-immo-gate); zwei Claudes: ACTOR-ki-client (Desktop) und FUNC-modell-aufrufen (headless); Skills für den headless Claude nicht im Modell",
+  "rechte": "eigene Grafik",
+  "erstellt": "2026-11-09",
+  "reproduzieren": "npx playwright screenshot --viewport-size=1080,1350 --wait-for-timeout=1500 \"file://$PWD/channels/assets/2026-11-01-blatt-papier/blatt-papier--src.html\" channels/assets/2026-11-01-blatt-papier/blatt-papier--li-4x5.png",
+  "alt": "Grafik mit Titel „Wie funktioniert das Ding?“. In der Mitte drei Kästen untereinander: Aufgabe ausführen, immo-cockpit, Betrieb. In „Aufgabe ausführen“ steht immo-gate, das Namen ersetzt, Zugriffe prüft und die Schlüssel hält. Es liefert Daten und Skills an zwei Claudes: links Claude Desktop beim Makler, der Aufträge gibt, rechts Claude headless in Läufen. Der Makler gibt im immo-cockpit frei, der Admin richtet den Betrieb ein. Rechts der Zeitplan, der Läufe startet, sichert und prüft. Zwischen den Kästen: Vorschläge und jede Aktivität ins immo-cockpit, Freigabe zurück, vom immo-cockpit zum Betrieb ins Protokoll. Darunter: Liefert das Modell dieses Blatt nicht, fehlt ihm eine Ebene.",
+  "verwendet_in": [
+    "channels/linkedin/2026-11-03-blatt-papier-systemmodell.md"
+  ],
+  "varianten": [
+    "blatt-papier--li-4x5.png",
+    "blatt-papier--src.html",
+    "blatt-papier--gve-ebene1.png",
+    "blatt-papier--gve-ebene2-task.png"
+  ],
+  "beleg": "blatt-papier--gve-ebene1.png: Screenshot graph-view-edit, View Netz, Reiter FUNC, Systemknoten aufgeklappt, Fit; http://localhost:43808/ (graphcode 0.36.1), 2026-11-09; blatt-papier--gve-ebene2-task.png: zusätzlich „Task ausführen“ aufgeklappt"
+}

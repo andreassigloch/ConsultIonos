@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1300" viewBox="0 0 1600 1300" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1600" height="1300" fill="#F5F6F0"/>
+<text x="60" y="74" font-size="40" font-weight="700" fill="#151515">Kommunikations-Stränge und ihre Beiträge</text>
+<text x="60" y="108" font-size="19" fill="#5B6060">Stand 29.11.2026 · 17 Themen: 6 Artikel, 11 Beiträge · ein Beitrag trägt genau einen Strang</text>
+<line x1="60" y1="134" x2="1540" y2="134" stroke="#CDD4A3" stroke-width="2"/>
+<rect x="60" y="170" width="480" height="148" rx="10" fill="#3E4808"/>
+<circle cx="104" cy="214" r="25" fill="#FFFFFF" fill-opacity="0.16"/>
+<text x="104" y="224" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="144" y="206" font-size="23" font-weight="700" fill="#FFFFFF">Struktur und Grundierung</text>
+<text x="144" y="232" font-size="23" font-weight="700" fill="#FFFFFF">vor Statistik</text>
+<text x="82" y="266" font-size="15" font-weight="600" fill="#FFFFFF" fill-opacity="0.92">Das Dach — dafür will ich bekannt sein</text>
+<text x="82" y="290" font-size="15" fill="#FFFFFF" fill-opacity="0.80">Verlässlichkeit entsteht aus einem geprüften Modell der</text>
+<text x="82" y="308" font-size="15" fill="#FFFFFF" fill-opacity="0.80">Sache, nicht aus mehr Statistik.</text>
+<rect x="60" y="340" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#3E4808" stroke-width="3"/>
+<rect x="60" y="340" width="6" height="96" rx="3" fill="#3E4808"/>
+<text x="84" y="370" font-size="17" font-weight="700" fill="#3E4808">10</text>
+<text x="118" y="370" font-size="17" font-weight="600" fill="#151515">SE-Modell und Code: Der Vertrag</text>
+<text x="118" y="392" font-size="17" font-weight="600" fill="#151515">ist der Treffpunkt</text>
+<rect x="118" y="404" width="99" height="24" rx="12" fill="#3E4808"/>
+<text x="167.5" y="421" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Artikel</text>
+<rect x="225" y="404" width="121" height="24" rx="12" fill="#F0F0EC"/>
+<text x="285.5" y="421" font-size="14" font-weight="600" fill="#5B6060" text-anchor="middle">Ankerpost</text>
+<rect x="60" y="448" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="60" y="448" width="6" height="96" rx="3" fill="#3E4808"/>
+<text x="84" y="478" font-size="17" font-weight="700" fill="#3E4808">6</text>
+<text x="118" y="478" font-size="17" font-weight="600" fill="#151515">Zwei Testsätze aus einer</text>
+<text x="118" y="500" font-size="17" font-weight="600" fill="#151515">Spezifikation: 17 zu 0</text>
+<rect x="118" y="512" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="167.5" y="529" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<rect x="225" y="512" width="154" height="24" rx="12" fill="#F0F0EC"/>
+<text x="302.0" y="529" font-size="14" font-weight="600" fill="#5B6060" text-anchor="middle">Teaser zu 10</text>
+<rect x="60" y="556" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="60" y="556" width="6" height="96" rx="3" fill="#3E4808"/>
+<text x="84" y="586" font-size="17" font-weight="700" fill="#3E4808">4</text>
+<text x="118" y="586" font-size="17" font-weight="600" fill="#151515">Wo das Modell keine Antwort hat,</text>
+<text x="118" y="608" font-size="17" font-weight="600" fill="#151515">muss man messen</text>
+<rect x="118" y="620" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="167.5" y="637" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<rect x="60" y="664" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="60" y="664" width="6" height="96" rx="3" fill="#3E4808"/>
+<text x="84" y="694" font-size="17" font-weight="700" fill="#3E4808">8</text>
+<text x="118" y="694" font-size="17" font-weight="600" fill="#151515">Dieselbe Regel an zwei Stellen —</text>
+<text x="118" y="716" font-size="17" font-weight="600" fill="#151515">eine davon gelöscht</text>
+<rect x="118" y="728" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="167.5" y="745" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<rect x="60" y="772" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="60" y="772" width="6" height="96" rx="3" fill="#3E4808"/>
+<text x="84" y="802" font-size="17" font-weight="700" fill="#3E4808">13</text>
+<text x="118" y="802" font-size="17" font-weight="600" fill="#151515">Wissen aus Entscheidungen,</text>
+<text x="118" y="824" font-size="17" font-weight="600" fill="#151515">nicht aus Ähnlichkeit</text>
+<rect x="118" y="836" width="99" height="24" rx="12" fill="#3E4808"/>
+<text x="167.5" y="853" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Artikel</text>
+<rect x="60" y="880" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="60" y="880" width="6" height="96" rx="3" fill="#3E4808"/>
+<text x="84" y="910" font-size="17" font-weight="700" fill="#3E4808">15</text>
+<text x="118" y="910" font-size="17" font-weight="600" fill="#151515">Der Gegenleser gehört in die</text>
+<text x="118" y="932" font-size="17" font-weight="600" fill="#151515">Entwicklung, nicht in den Betrieb</text>
+<rect x="118" y="944" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="167.5" y="961" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<rect x="60" y="988" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="60" y="988" width="6" height="96" rx="3" fill="#3E4808"/>
+<text x="84" y="1018" font-size="17" font-weight="700" fill="#3E4808">17</text>
+<text x="118" y="1018" font-size="17" font-weight="600" fill="#151515">Vom Bestandssystem</text>
+<text x="118" y="1040" font-size="17" font-weight="600" fill="#151515">zum Modell</text>
+<rect x="118" y="1052" width="99" height="24" rx="12" fill="#3E4808"/>
+<text x="167.5" y="1069" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Artikel</text>
+<rect x="225" y="1052" width="165" height="24" rx="12" fill="#F0F0EC"/>
+<text x="307.5" y="1069" font-size="14" font-weight="600" fill="#5B6060" text-anchor="middle">Zahlen fehlen</text>
+<rect x="560" y="170" width="480" height="148" rx="10" fill="#68780E"/>
+<circle cx="604" cy="214" r="25" fill="#FFFFFF" fill-opacity="0.16"/>
+<text x="604" y="224" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<text x="644" y="206" font-size="23" font-weight="700" fill="#FFFFFF">Verlässlicher Einsatz</text>
+<text x="644" y="232" font-size="23" font-weight="700" fill="#FFFFFF">von Sprachmodellen</text>
+<text x="582" y="266" font-size="15" font-weight="600" fill="#FFFFFF" fill-opacity="0.92">Die Tür — hier werde ich gefunden</text>
+<text x="582" y="290" font-size="15" fill="#FFFFFF" fill-opacity="0.80">Den Unterschied macht nicht das Modell, sondern die</text>
+<text x="582" y="308" font-size="15" fill="#FFFFFF" fill-opacity="0.80">Vorrichtung darum.</text>
+<rect x="560" y="340" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="560" y="340" width="6" height="96" rx="3" fill="#68780E"/>
+<text x="584" y="370" font-size="17" font-weight="700" fill="#68780E">11</text>
+<text x="618" y="370" font-size="17" font-weight="600" fill="#151515">Der Agent bleibt im Kreis — wenn</text>
+<text x="618" y="392" font-size="17" font-weight="600" fill="#151515">der Kreis geschlossen ist</text>
+<rect x="618" y="404" width="99" height="24" rx="12" fill="#68780E"/>
+<text x="667.5" y="421" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Artikel</text>
+<rect x="560" y="448" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="560" y="448" width="6" height="96" rx="3" fill="#68780E"/>
+<text x="584" y="478" font-size="17" font-weight="700" fill="#68780E">2</text>
+<text x="618" y="478" font-size="17" font-weight="600" fill="#151515">Beim ersten Versuch waren</text>
+<text x="618" y="500" font-size="17" font-weight="600" fill="#151515">alle 17 Texte falsch</text>
+<rect x="618" y="512" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="667.5" y="529" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<rect x="560" y="556" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="560" y="556" width="6" height="96" rx="3" fill="#68780E"/>
+<text x="584" y="586" font-size="17" font-weight="700" fill="#68780E">1</text>
+<text x="618" y="586" font-size="17" font-weight="600" fill="#151515">Vorlage eingeführt, Prüfung offen</text>
+<text x="618" y="608" font-size="17" font-weight="600" fill="#151515">gelassen — 47 Fälle später</text>
+<rect x="618" y="620" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="667.5" y="637" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<rect x="560" y="664" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="560" y="664" width="6" height="96" rx="3" fill="#68780E"/>
+<text x="584" y="694" font-size="17" font-weight="700" fill="#68780E">7</text>
+<text x="618" y="694" font-size="17" font-weight="600" fill="#151515">Zwei Arbeitsanweisungen gelöscht —</text>
+<text x="618" y="716" font-size="17" font-weight="600" fill="#151515">eine kam zurück</text>
+<rect x="618" y="728" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="667.5" y="745" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<rect x="560" y="772" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="560" y="772" width="6" height="96" rx="3" fill="#68780E"/>
+<text x="584" y="802" font-size="17" font-weight="700" fill="#68780E">9</text>
+<text x="618" y="802" font-size="17" font-weight="600" fill="#151515">Ein Assistent, der eine echte</text>
+<text x="618" y="824" font-size="17" font-weight="600" fill="#151515">Kundenwebsite pflegt</text>
+<rect x="618" y="836" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="667.5" y="853" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<rect x="725" y="836" width="176" height="24" rx="12" fill="#F0F0EC"/>
+<text x="813.0" y="853" font-size="14" font-weight="600" fill="#5B6060" text-anchor="middle">Anwendungsfall</text>
+<rect x="1060" y="170" width="480" height="148" rx="10" fill="#9BAA47"/>
+<circle cx="1104" cy="214" r="25" fill="#FFFFFF" fill-opacity="0.16"/>
+<text x="1104" y="224" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">C</text>
+<text x="1144" y="206" font-size="23" font-weight="700" fill="#FFFFFF">Systems Engineering</text>
+<text x="1144" y="232" font-size="23" font-weight="700" fill="#FFFFFF">und Architektur</text>
+<text x="1082" y="266" font-size="15" font-weight="600" fill="#FFFFFF" fill-opacity="0.92">Der Nachweis — hier entscheiden Auftrag und Stelle</text>
+<text x="1082" y="296" font-size="15" fill="#FFFFFF" fill-opacity="0.80">Entwicklungsdisziplin ist messbar, keine Haltungsfrage.</text>
+<rect x="1060" y="340" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="1060" y="340" width="6" height="96" rx="3" fill="#9BAA47"/>
+<text x="1084" y="370" font-size="17" font-weight="700" fill="#9BAA47">3</text>
+<text x="1118" y="370" font-size="17" font-weight="600" fill="#151515">Eine Regel scharf stellen, obwohl</text>
+<text x="1118" y="392" font-size="17" font-weight="600" fill="#151515">41 Stellen sie brechen</text>
+<rect x="1118" y="404" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="1167.5" y="421" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<rect x="1060" y="448" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="1060" y="448" width="6" height="96" rx="3" fill="#9BAA47"/>
+<text x="1084" y="478" font-size="17" font-weight="700" fill="#9BAA47">5</text>
+<text x="1118" y="478" font-size="17" font-weight="600" fill="#151515">Der Vorversuch, der weder</text>
+<text x="1118" y="500" font-size="17" font-weight="600" fill="#151515">Ja noch Nein sagte</text>
+<rect x="1118" y="512" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="1167.5" y="529" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<rect x="1060" y="556" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="1060" y="556" width="6" height="96" rx="3" fill="#9BAA47"/>
+<text x="1084" y="586" font-size="17" font-weight="700" fill="#9BAA47">14</text>
+<text x="1118" y="586" font-size="17" font-weight="600" fill="#151515">Arbeitsvorbereitung für eine</text>
+<text x="1118" y="608" font-size="17" font-weight="600" fill="#151515">Codefabrik</text>
+<rect x="1118" y="620" width="99" height="24" rx="12" fill="#9BAA47"/>
+<text x="1167.5" y="637" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Artikel</text>
+<rect x="1060" y="664" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="1060" y="664" width="6" height="96" rx="3" fill="#9BAA47"/>
+<text x="1084" y="694" font-size="17" font-weight="700" fill="#9BAA47">18</text>
+<text x="1118" y="694" font-size="17" font-weight="600" fill="#151515">Ein vollständiges Referenz-</text>
+<text x="1118" y="716" font-size="17" font-weight="600" fill="#151515">modell, durchgezogen</text>
+<rect x="1118" y="728" width="99" height="24" rx="12" fill="#9BAA47"/>
+<text x="1167.5" y="745" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Artikel</text>
+<rect x="1060" y="772" width="480" height="96" rx="8" fill="#FFFFFF" stroke="#CDD4A3" stroke-width="1"/>
+<rect x="1060" y="772" width="6" height="96" rx="3" fill="#9BAA47"/>
+<text x="1084" y="802" font-size="17" font-weight="700" fill="#9BAA47">16</text>
+<text x="1118" y="802" font-size="17" font-weight="600" fill="#151515">Nur messen, was eine Reaktion</text>
+<text x="1118" y="824" font-size="17" font-weight="600" fill="#151515">auslösen kann</text>
+<rect x="1118" y="836" width="99" height="24" rx="12" fill="#E6E9D1"/>
+<text x="1167.5" y="853" font-size="14" font-weight="600" fill="#3E4808" text-anchor="middle">Beitrag</text>
+<line x1="60" y1="1156" x2="1540" y2="1156" stroke="#CDD4A3" stroke-width="2"/>
+<text x="60" y="1186" font-size="17" font-weight="700" fill="#151515">Belegart statt vierter Strang:</text>
+<text x="60" y="1212" font-size="16" fill="#5B6060">Verfahren = am eigenen Werkzeug gemessen. Anwendungsfall = dasselbe an einem laufenden Geschäft, mit echten Nutzern und echtem Schaden im Fehlerfall.</text>
+<text x="60" y="1236" font-size="16" fill="#5B6060">Die Immobilien-Plattform ist der Anwendungsfall, kein eigenes Thema — sie belegt A, B und C unter Last. Ein Anwendungsfall ohne Strang ist Werbung.</text>
+<text x="60" y="1266" font-size="16" fill="#5B6060">Reserve, trägt keinen Strang: R1 · Eine eigene englische Spur statt einer übersetzten Website — brauchbar im Immobilien-Kanal, nicht im fachlichen Profil.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNTk0NjNjMS04NmQ1LTQxMmEtOGM3Yy1hOWU5YTQyZmI4M2YAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCn2xtJBfbrDtmCaSUb+l8wAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMDMyOTgyMS0wNmNhLTQxMWItODU0YS0wNTYyOWMwM2E3MTRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo2zfD10oOAgDmp9Tnz+Ji7wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg1+L47ZFsbEOweIv1+gruAziL5iw/vJS6GZpTaNLDJm2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNtFuAFAFdgbY8Zg8s8WuSEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINefCKdE+f9PONncX+w5kGaklTjnJYDwP9kbBQR3tK5fZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTvpZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE1OTQ2M2MxLTg2ZDUtNDEyYS04YzdjLWE5ZTlhNDJmYjgzZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjAyNWZmNzJhLTlmMDItNDM1YS05MzZlLTAwMDZmMDI1YWZlMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDX4vjtkWxsQ7B4i/X6Cu4DOIvmLD+8lLoZmlNo0sMmbaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWoNanlM1BP2F3aNHpFQKvAuXg/iU1gFNhfycyZONzICiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggBQz3j6FOvsjCMaezLzKw98JidrDKnjhhWwbQnS54JiF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMD7auf7y2HZFt2Hm+vax10lwxjorFtuYvkDc1GXUYtpmVIS0ruZLMZueIUTll9x1obZtS0I+fZicp4jXbr5upE=</c2pa:manifest></metadata></svg>

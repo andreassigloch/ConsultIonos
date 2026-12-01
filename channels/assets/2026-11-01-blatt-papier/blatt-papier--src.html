@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Das eine Blatt</title>
+<style>
+@font-face{font-family:'Poppins';font-weight:400;src:url('../../../node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2')}
+@font-face{font-family:'Poppins';font-weight:500;src:url('../../../node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('../../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2')}
+:root{--bg:#F8F8F6;--fg:#151515;--fg2:#4A4A4A;--fg3:#6B6B6B;--gruen:#68780E;--gruen50:#F5F6F0;--gruen100:#E6E9D1;--rand:#E2E8F0}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:'Poppins',sans-serif}
+.wrap{width:1080px;height:1350px;box-sizing:border-box;padding:84px 56px 56px;display:flex;flex-direction:column}
+.kopf{padding:0 16px}
+.kicker{font-size:18px;letter-spacing:.32em;color:var(--gruen);font-weight:500}
+h1{margin:14px 0 0;font-size:58px;line-height:1.12;font-weight:600;letter-spacing:-.01em}
+.lead{margin:20px 0 0;font-size:24px;line-height:1.5;color:var(--fg2)}
+svg{display:block;margin-top:48px;width:968px;height:auto}
+.fn rect{fill:#fff;stroke:var(--gruen);stroke-width:2.5}
+.ft{font-size:27px;font-weight:600;fill:var(--fg)}
+.fd{font-size:17px;fill:var(--fg2)}
+.ak rect{fill:var(--gruen50);stroke:#CDD4A3;stroke-width:1.5;stroke-dasharray:6 5}
+.at{font-size:21px;font-weight:600;fill:var(--fg);text-anchor:middle}
+.ad{font-size:15px;fill:var(--fg3);text-anchor:middle}
+.pf{stroke:var(--gruen);stroke-width:3;fill:none}
+.teil rect{fill:var(--gruen50);stroke:#CDD4A3;stroke-width:1.5}
+.teil.gate rect{fill:var(--gruen100);stroke:var(--gruen);stroke-width:2.5}
+.tt{font-size:21px;font-weight:600;fill:var(--fg);text-anchor:middle}
+.td{font-size:14px;fill:var(--fg2);text-anchor:middle}
+.lb{font-size:16px;font-weight:500;fill:var(--fg)}
+.statement{margin:auto 16px 0;font-size:30px;font-weight:600;line-height:1.3}
+.statement span{color:var(--gruen)}
+footer{margin:40px 16px 0;border-top:1px solid var(--rand);padding-top:30px;display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:14px}
+.logo img{height:52px}
+.logo small{font-size:15px;color:var(--fg3)}
+footer .url{font-size:21px;color:var(--fg2)}
+</style></head>
+<body><div class="wrap">
+<div class="kopf">
+<div class="kicker">DAS EINE BLATT</div>
+<h1>Wie funktioniert das Ding?</h1>
+<p class="lead">Ein Immobilienbüro arbeitet mit KI. Das Systemmodell auf der obersten Ebene, mit Claude und immo-gate.</p>
+</div>
+<svg id="s" viewBox="0 0 968 690" role="img" aria-label="Funktionssicht Ebene 1"></svg>
+<p class="statement">Liefert das Modell dieses Blatt nicht, <span>fehlt ihm eine Ebene.</span></p>
+<footer>
+  <div class="logo"><img src="../../../public/images/logo.svg" alt="Sigloch Consulting"><small>Struktur vor KI.</small></div>
+  <span class="url">siglochconsulting.de</span>
+</footer>
+</div>
+<script>
+const NS='http://www.w3.org/2000/svg',S=document.getElementById('s');
+const mk=(t,a,p,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;(p||S).appendChild(e);return e;};
+const d=mk('defs',{}),m=mk('marker',{id:'a',viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:5,markerHeight:5,orient:'auto-start-reverse'},d);mk('path',{d:'M0,0L10,5L0,10z',fill:'#68780E'},m);
+// Funktionen der Ebene 1 (Systemmodell immo-infra)
+const FX=290,FW=388,FH=[224,136,136],FY=[0,300,552],MI=i=>FY[i]+FH[i]/2;
+const F=[['Aufgabe ausführen'],
+         ['immo-cockpit','Freigaben mit echten Namen,','Protokoll und Berichte'],
+         ['Betrieb','Zugänge, Sicherung, Wiederherstellung,','Prüfung des Umfelds']];
+F.forEach((f,i)=>{const g=mk('g',{class:'fn'});mk('rect',{x:FX,y:FY[i],width:FW,height:FH[i],rx:14},g);
+  mk('text',{class:'ft',x:FX+26,y:FY[i]+50},g,f[0]);if(f[1]){mk('text',{class:'fd',x:FX+26,y:FY[i]+86},g,f[1]);mk('text',{class:'fd',x:FX+26,y:FY[i]+110},g,f[2]);}});
+// Beteiligte
+const AW=170,AH=100,SY=FY[0]+76,SH=126,YM=SY+SH/2;
+const akteur=(x,y,t,u)=>{const g=mk('g',{class:'ak'});mk('rect',{x,y,width:AW,height:AH,rx:12},g);mk('text',{class:'at',x:x+AW/2,y:y+(u?44:58)},g,t);if(u)mk('text',{class:'ad',x:x+AW/2,y:y+70},g,u);};
+const teil=(x,y,w,h,cls,t,zeilen)=>{const g=mk('g',{class:cls});mk('rect',{x,y,width:w,height:h,rx:10},g);
+  mk('text',{class:'tt',x:x+w/2,y:y+36},g,t);const y0=y+(zeilen.length>2?64:72);zeilen.forEach((z,i)=>mk('text',{class:'td',x:x+w/2,y:y0+i*21},g,z));};
+// Makler mit dem lokalen Claude (KI-Client)
+{const g=mk('g',{class:'ak'}),y0=FY[0]+40,h=FY[1]+18+AH-y0;mk('rect',{x:0,y:y0,width:AW,height:h,rx:12},g);
+ mk('text',{class:'at',x:AW/2,y:FY[1]+12},g,'Makler');}
+teil(14,SY,AW-28,SH,'teil','Claude',['Desktop','beim Makler']);
+akteur(0,FY[2]+18,'Admin');
+akteur(798,FY[1]+18,'Zeitplan','ohne Person');
+const linie=(pts,beide)=>mk('path',{class:'pf',d:'M'+pts.map(p=>p.join(',')).join(' L'),'marker-end':'url(#a)',...(beide?{'marker-start':'url(#a)'}:{})});
+const text=(x,y,t,a)=>mk('text',{class:'lb',x,y,'text-anchor':a||'middle'},null,t);
+// Aufgabe ausführen aufgeklappt: immo-gate (Auf Ressourcen zugreifen) zwischen beiden Claudes
+{const w1=150,w2=120,x1=FX+20,x2=FX+FW-20-w2;
+ teil(x1,SY,w1,SH,'teil gate','immo-gate',['ersetzt Namen,','prüft Zugriffe,','hält Schlüssel']);
+ teil(x2,SY,w2,SH,'teil','Claude',['headless','in Läufen']);
+ linie([[AW-14+6,YM],[x1-6,YM]],true);text((AW+FX)/2,YM-14,'Aufträge');text((AW+FX)/2,YM+26,'Daten, Skills');
+ linie([[x1+w1+6,YM],[x2-6,YM]],true);text((x1+w1+x2)/2,YM-14,'Daten,');text((x1+w1+x2)/2,YM+26,'Skills');}
+// links: Beteiligte ⇄ Funktionen
+[['gibt frei',1],['richtet ein',2]].forEach(([t,i])=>{const y=MI(i);linie([[AW+8,y],[FX-8,y]],true);text((AW+FX)/2,y-14,t);});
+// rechts: Zeitplan startet
+const zx=883;
+linie([[zx,FY[1]+18-6],[zx,MI(0)],[FX+FW+8,MI(0)]]);text(zx-10,MI(0)-14,'startet Läufe','end');
+linie([[zx,FY[1]+18+AH+6],[zx,MI(2)],[FX+FW+8,MI(2)]]);text(zx-10,MI(2)-14,'sichert, prüft','end');
+// senkrecht zwischen den Funktionen
+const g1=FY[0]+FH[0],g2=FY[1];
+linie([[430,g1+6],[430,g2-8]]);text(418,(g1+g2)/2-2,'Vorschläge,','end');text(418,(g1+g2)/2+20,'jede Aktivität','end');
+linie([[538,g2-6],[538,g1+8]]);text(552,(g1+g2)/2+9,'Freigabe','start');
+const g3=FY[1]+FH[1],g4=FY[2];
+linie([[FX+FW/2,g3+6],[FX+FW/2,g4-8]]);text(FX+FW/2+14,(g3+g4)/2+9,'ins Protokoll','start');
+</script></body></html>

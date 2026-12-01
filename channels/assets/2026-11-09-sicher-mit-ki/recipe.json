@@ -1,0 +1,15 @@
+{
+  "motiv": "Praxisfall „Den Namen der Kundin sieht die KI nie.“: immo-gate zwischen Büro und KI am Beispiel einer Lagebewertung, echte Daten links, Platzhalter rechts",
+  "quelle": "eigene HTML-Ausgangsfassung sicher-mit-ki--src.html im Stil der Vorlage praxisfall; Beispiel aus dem privaten Artefakt „Sigloch Infrastruktur-Gesamtbild“ (immo-infra), Abschnitt „Was die KI von Kunden sieht“ und Reiter Lagebewertung; Namen neutralisiert (CRM), Gate und Cockpit als immo-gate und immo-cockpit, Beispieldaten Erika Mustermann, Teststraße 12",
+  "rechte": "eigene Grafik",
+  "erstellt": "2026-11-09",
+  "reproduzieren": "npx playwright screenshot --viewport-size=1080,1350 --wait-for-timeout=1500 \"file://$PWD/channels/assets/2026-11-09-sicher-mit-ki/sicher-mit-ki--src.html\" channels/assets/2026-11-09-sicher-mit-ki/sicher-mit-ki--li-4x5.png",
+  "alt": "Grafik mit Titel „Den Namen der Kundin sieht die KI nie.“ Links das Büro mit echten Daten aus dem CRM: Erika Mustermann, Teststraße 12, Musterstadt, 78 Quadratmeter, 3 Zimmer. In der Mitte immo-gate. Ein Pfeil nach rechts: Sie ersetzt Name und Hausnummer, die KI bekommt Eigentümer A und Teststraße ohne Nummer. Die KI schreibt „Guten Tag Eigentümer A“. Ein Pfeil zurück: immo-gate prüft den Text und setzt den Namen ohne KI ein. Im immo-cockpit sieht die Maklerin „Guten Tag Frau Mustermann“ und gibt frei. Darunter: Die KI schreibt den Brief. Die Namen bleiben im Büro.",
+  "verwendet_in": [
+    "channels/linkedin/2026-11-09-sicher-mit-ki.md"
+  ],
+  "varianten": [
+    "sicher-mit-ki--li-4x5.png",
+    "sicher-mit-ki--src.html"
+  ]
+}

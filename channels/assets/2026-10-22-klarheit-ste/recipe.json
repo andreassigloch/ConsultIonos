@@ -1,0 +1,10 @@
+{
+  "motiv": "Statement „Klarheit!“ mit Vorher/Nachher-Satz aus dem ASD-STE100-Wörterbuch (Eintrag „request“)",
+  "quelle": "eigene HTML-Ausgangsfassung klarheit-ste--src.html; Beispielsatz nach https://ste.valaratomics.com/dictionary/?page=222",
+  "rechte": "eigene Grafik; Beispielsatz ist ein Zitat aus dem Standard",
+  "erstellt": "2026-10-22",
+  "reproduzieren": "npx playwright screenshot --viewport-size=1080,1350 \"file://$PWD/channels/assets/2026-10-22-klarheit-ste/klarheit-ste--src.html\" channels/assets/2026-10-22-klarheit-ste/klarheit-ste--li-4x5.png",
+  "alt": "Grafik mit Titel „Klarheit!“. Vorher, durchgestrichen: „Any request for assistance should be addressed to the manufacturer.“ Nachher: „IF AID IS NECESSARY, WRITE TO THE MANUFACTURER.“ Darunter: Bedingung zuerst. Eine Handlung. Aktiv. Gilt auch für Vorgaben an KI-Agenten.",
+  "verwendet_in": ["channels/linkedin/2026-10-22-requirements-ki-agenten.md"],
+  "varianten": ["klarheit-ste--li-4x5.png", "klarheit-ste--src.html"]
+}

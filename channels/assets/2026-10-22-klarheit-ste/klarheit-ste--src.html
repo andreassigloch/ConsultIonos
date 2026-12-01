@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<!-- Ausgangsfassung für klarheit-ste--li-4x5.png; Render-Befehl in recipe.json -->
+<style>
+  @font-face { font-family: 'Poppins'; font-weight: 400; src: url('../../../node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 600; src: url('../../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2') format('woff2'); }
+  html, body { margin: 0; }
+  body {
+    width: 1080px; height: 1350px; box-sizing: border-box; padding: 104px 72px 64px;
+    display: flex; flex-direction: column;
+    background: #151515; color: #ffffff; font-family: 'Poppins', sans-serif;
+  }
+  .kicker { font-size: 22px; letter-spacing: 0.3em; color: #9baa47; }
+  h1 { margin: 120px 0 0; font-size: 168px; line-height: 1; font-weight: 600; letter-spacing: -0.02em; }
+  h1 span { color: #9baa47; }
+  .label { margin: 0; font-size: 20px; letter-spacing: 0.25em; }
+  .vorher { margin-top: 96px; }
+  .vorher .label { color: #8a8a8a; }
+  .vorher p.satz { margin: 12px 0 0; font-size: 36px; line-height: 1.35; color: #8a8a8a; text-decoration: line-through; text-decoration-thickness: 2px; }
+  .nachher { margin-top: 48px; }
+  .nachher .label { color: #9baa47; }
+  .nachher p.satz { margin: 12px 0 0; font-size: 54px; line-height: 1.15; font-weight: 600; }
+  .strich { margin-top: 48px; width: 96px; height: 4px; background: #9baa47; }
+  .regel { margin: 32px 0 0; font-size: 32px; line-height: 1.45; color: #cbd5e1; }
+  .quelle { margin: 20px 0 0; font-size: 20px; color: #8a8a8a; }
+  footer {
+    margin-top: auto; padding-top: 40px; border-top: 1px solid #3a3a3a;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  footer img { height: 48px; }
+  footer span { font-size: 22px; color: #cbd5e1; }
+</style>
+</head>
+<body>
+  <div class="kicker">STRUKTUR VOR KI</div>
+  <h1>Klarheit<span>!</span></h1>
+
+  <div class="vorher">
+    <p class="label">VORHER</p>
+    <p class="satz">Any request for assistance should be addressed to the manufacturer.</p>
+  </div>
+
+  <div class="nachher">
+    <p class="label">NACHHER</p>
+    <p class="satz">IF AID IS NECESSARY,<br>WRITE TO THE MANUFACTURER.</p>
+  </div>
+
+  <div class="strich"></div>
+  <p class="regel">Bedingung zuerst. Eine Handlung. Aktiv.<br>Gilt auch für Vorgaben an KI-Agenten.</p>
+  <p class="quelle">Beispiel aus ASD-STE100, dem Schreibstandard der Luftfahrt-Wartung</p>
+
+  <footer>
+    <img src="../../../src/assets/logo/logo-dunkel.svg" alt="Sigloch Consulting">
+    <span>siglochconsulting.de</span>
+  </footer>
+</body>
+</html>
