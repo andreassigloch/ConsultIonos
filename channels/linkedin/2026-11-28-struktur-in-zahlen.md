@@ -1,7 +1,7 @@
 # LinkedIn Beitrag - Zwei Testsätze, eine Spezifikation
 
 **Eigene Seite:** keine — kein Blogartikel, die Zahlen stehen nur hier
-**Beitragstyp:** Praxisbeitrag (Post, ~1.600 Zeichen)
+**Beitragstyp:** Praxisbeitrag (Post, rund 2.400 Zeichen, Grenze 3.000)
 **Status:** fertig, nicht veröffentlicht — erst nach dem Artikel vom 01.12. posten (Teaser)
 **Strang:** A — Struktur und Grundierung vor Statistik (Thema 6)
 **Anschluss:** Zahlen zum Artikel vom 01.12.2026 („SE-Modell und Code: Der Vertrag ist der Treffpunkt“), dort nur die Summe 44 zu 27
@@ -20,7 +20,7 @@ In meinem Artikel „SE-Modell und Code: Der Vertrag ist der Treffpunkt“ stand
 
 Der Aufbau: 20 Schnittstellen meiner Software, jede mit einem Vertrag — der Festlegung, welche Daten sie annimmt. In diese Verträge habe ich 48 Fehler eingebaut, mechanisch nach festen Regeln, die Liste vor dem ersten Durchlauf festgeschrieben. Dann zwei Prüfwege gegen dieselbe Festlegung: die Tests, die mein KI-Agent daraus geschrieben hat, und ein Generator ohne Sprachmodell, der die Prüfungen direkt aus dem Vertrag ableitet.
 
-Die Summe ist 44 zu 27. Wichtiger ist die Aufteilung: **17 Fehler fand nur der Generator. Keinen einzigen fand nur der Agent.** Vier fand keiner von beiden.
+Die Summe war 44 zu 27. Entscheidend ist: **17 Fehler fand nur der Generator. Keinen einzigen fand nur der Agent.** Vier fand keiner von beiden.
 
 Am deutlichsten wird es bei einer Fehlerart: 16-mal habe ich ein Pflichtfeld zu einem freiwilligen gemacht — eine Änderung, die später echte Daten durchlässt, die niemand erwartet. Der Generator bemerkte alle 16. Die Tests des Agenten zwei.
 
