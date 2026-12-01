@@ -1,5 +1,7 @@
 # LinkedIn Post - Datenreife #3: Markt & Trends
 
+**Status:** verworfen am 2026-12-01. Grund: veraltet, Entscheidung des Autors (Board 2026-11, Auftrag A5).
+
 **Slug:** `datenreife-03-markt-trends`
 **Bild:** `public/images/datenreife-datatalk.png` (vor Upload auf 1200x627 resizen)
 

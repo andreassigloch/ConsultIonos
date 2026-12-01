@@ -1,5 +1,7 @@
 # LinkedIn Post - KI-Agent mit Kreditkarte, Firewall dazwischen
 
+**Status:** verworfen am 2026-12-01. Grund: veraltet, Entscheidung des Autors (Board 2026-11, Auftrag A5).
+
 **Eigene Seite:** keine — Statement-Post, verweist auf den Artikel zum ersten MCP-Server
 **URL:** https://siglochconsulting.de/blog/mcp-server-propstack
 **Beitragstyp:** These

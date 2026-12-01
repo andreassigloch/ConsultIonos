@@ -1,5 +1,7 @@
 # LinkedIn Post - Requirements Engineering für KI-Agenten
 
+**Status:** verworfen am 2026-12-01. Grund: veraltet, Entscheidung des Autors (Board 2026-11, Auftrag A5).
+
 **Eigene Seite:** keine — Statement-Post, verweist auf bestehenden Artikel
 **URL:** https://siglochconsulting.de/blog/prompt-und-requirements-engineering
 **Beitragstyp:** These
