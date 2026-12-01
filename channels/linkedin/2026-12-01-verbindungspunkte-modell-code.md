@@ -4,8 +4,9 @@
 **Beitragstyp:** Artikel (LinkedIn → „Artikel schreiben"), kein Beitrag: Text ist länger als 3.000 Zeichen
 **Zielgruppe:** KI-interessierte Führungskräfte und Architekten, die ihren Teams Lösungen zeigen wollen. Keine Fachbegriffe aus der Softwareentwicklung ohne Erklärung.
 **Status:** veröffentlicht am 01.12.2026
+**LinkedIn:** https://www.linkedin.com/feed/update/urn:li:activity:7533493530648981504/
 **Strang:** A — Struktur und Grundierung vor Statistik (Ankerpost)
-**Cover:** `channels/assets/2026-11-29-verbindungspunkte/cover-1920x1080.png` (1920×1080), Alt-Text in `recipe.json`
+**Cover:** `channels/assets/2026-12-01-verbindungspunkte/cover-1920x1080.png` (1920×1080), Alt-Text in `recipe.json`
 **Teaser danach:** `2026-11-28-struktur-in-zahlen.md` (Beitrag, erst nach diesem Artikel)
 
 ## Einfügen in LinkedIn
