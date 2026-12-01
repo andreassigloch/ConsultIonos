@@ -1,0 +1,64 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Poppins';font-weight:400;src:url('../../../node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2')}
+@font-face{font-family:'Poppins';font-weight:500;src:url('../../../node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('../../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2')}
+:root{--bg:#151515;--panel:#1E2020;--rand:#33372E;--fg:#FFFFFF;--fg2:#CBD5E1;--fg3:#8A8A8A;--akz:#9BAA47;--akz2:#68780E}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;background:var(--bg);font-family:'Poppins',sans-serif;color:var(--fg);overflow:hidden}
+body{background:radial-gradient(ellipse 70% 60% at 50% 55%,#1F241A 0%,var(--bg) 70%)}
+.lbl{position:absolute;top:150px;font-size:22px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--fg3)}
+.code{position:absolute;left:1080px;top:250px;width:720px;height:560px;background:#101211;border:1.5px solid var(--rand);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.55);overflow:hidden}
+.bar{height:56px;display:flex;align-items:center;gap:10px;padding:0 22px;background:#191B19;border-bottom:1px solid var(--rand)}
+.dot{width:14px;height:14px;border-radius:50%}
+.tab{margin-left:20px;font:400 18px Menlo,monospace;color:var(--fg2);background:#101211;padding:8px 16px;border-radius:8px 8px 0 0;align-self:flex-end}
+pre{font:400 25px/1.75 Menlo,monospace;color:var(--fg2);padding:34px 38px}
+.c{color:#6B7066}.k{color:#C792EA}.f{color:var(--fg)}.s{color:var(--akz)}.n{color:#F0B86E}
+.hl{background:rgba(155,170,71,.14);border-left:4px solid var(--akz);margin-left:-38px;padding-left:34px;display:inline-block;width:calc(100% + 76px)}
+.ok{position:absolute;left:38px;bottom:30px;font:500 22px Menlo,monospace;color:var(--akz)}
+</style></head><body>
+<div class="lbl" style="left:150px;top:170px">Modell</div>
+<div class="lbl" style="left:1080px;top:170px">Realisierung</div>
+
+<svg width="1920" height="1080" style="position:absolute;left:0;top:0">
+ <defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#9BAA47"/></marker>
+ </defs>
+ <!-- Knoten A -->
+ <rect x="150" y="300" width="300" height="160" rx="18" fill="#1E2020" stroke="#CBD5E1" stroke-width="2"/>
+ <text x="300" y="372" text-anchor="middle" font-size="27" font-weight="600" fill="#fff">Namen</text>
+ <text x="300" y="408" text-anchor="middle" font-size="27" font-weight="600" fill="#fff">erfassen</text>
+ <text x="300" y="440" text-anchor="middle" font-size="17" fill="#8A8A8A">Funktion</text>
+ <!-- Knoten B -->
+ <rect x="150" y="640" width="300" height="160" rx="18" fill="#1E2020" stroke="#CBD5E1" stroke-width="2"/>
+ <text x="300" y="712" text-anchor="middle" font-size="27" font-weight="600" fill="#fff">Bericht</text>
+ <text x="300" y="748" text-anchor="middle" font-size="27" font-weight="600" fill="#fff">erstellen</text>
+ <text x="300" y="780" text-anchor="middle" font-size="17" fill="#8A8A8A">Funktion</text>
+ <!-- Ports -->
+ <rect x="289" y="449" width="22" height="22" rx="3" fill="#9BAA47"/>
+ <rect x="289" y="629" width="22" height="22" rx="3" fill="#9BAA47"/>
+ <!-- Fluss -->
+ <line x1="300" y1="471" x2="300" y2="622" stroke="#9BAA47" stroke-width="4" marker-end="url(#a)"/>
+ <!-- Vertrag -->
+ <rect x="160" y="515" width="280" height="70" rx="35" fill="#151515" stroke="#9BAA47" stroke-width="3"/>
+ <text x="300" y="545" text-anchor="middle" font-size="16" font-weight="500" fill="#8A8A8A" letter-spacing="2">VERTRAG</text>
+ <text x="300" y="572" text-anchor="middle" font-size="23" font-weight="600" fill="#9BAA47">NamenListe</text>
+ <!-- Verbindung Vertrag → Code -->
+ <path d="M440,550 C760,550 860,420 1078,420" fill="none" stroke="#9BAA47" stroke-width="3" stroke-dasharray="10 9" marker-end="url(#a)"/>
+ <text x="690" y="478" text-anchor="middle" font-size="19" font-weight="500" fill="#9BAA47">erzeugt</text>
+</svg>
+
+<div class="code">
+ <div class="bar"><span class="dot" style="background:#FF5F57"></span><span class="dot" style="background:#FEBC2E"></span><span class="dot" style="background:#28C840"></span><span class="tab">namen-liste.contract.ts</span></div>
+<pre><span class="c">// Vertrag, aus dem Modell erzeugt</span>
+<span class="hl"><span class="k">export const</span> <span class="f">NamenListe</span> = z.<span class="f">object</span>({</span>
+  namen:  z.<span class="f">array</span>(z.<span class="f">string</span>().<span class="f">min</span>(<span class="n">1</span>)),
+  anzahl: z.<span class="f">number</span>().<span class="f">int</span>().<span class="f">nonnegative</span>(),
+});
+
+<span class="c">// Code prüfen gegen den Vertrag</span>
+<span class="k">type</span> <span class="f">Ein</span> = z.<span class="f">infer</span>&lt;<span class="k">typeof</span> <span class="f">NamenListe</span>&gt;;
+</pre>
+ <div class="ok">✓ 13 Testfälle erzeugt · 0 Abweichungen</div>
+</div>
+</body></html>
