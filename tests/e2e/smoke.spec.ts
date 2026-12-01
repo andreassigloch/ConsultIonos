@@ -151,6 +151,19 @@ test.describe('Publikationen Page', () => {
     const conferenceSection = page.locator('[data-testid="conference-section"]');
     await expect(conferenceSection).toBeVisible();
   });
+
+  test('should list LinkedIn-only articles with their LinkedIn link', async ({ page }) => {
+    await page.goto('/publikationen');
+
+    const card = page.locator('[data-testid="linkedin-2026-12-01-se-modell-und-code-der-vertrag-ist-der-treffpunkt"]');
+    await expect(card).toBeVisible();
+    await expect(card.locator('.publication-title a')).toHaveAttribute(
+      'href',
+      'https://www.linkedin.com/feed/update/urn:li:activity:7533493530648981504/'
+    );
+    // No blog page exists for this article
+    await expect(card.getByText('Artikel lesen')).toHaveCount(0);
+  });
 });
 
 test.describe('Kontakt Page', () => {

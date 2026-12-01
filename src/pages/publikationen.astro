@@ -33,6 +33,14 @@ interface ExternalPublication {
 
 const externalPublications: ExternalPublication[] = [
   {
+    title: "SE-Modell und Code: Der Vertrag ist der Treffpunkt",
+    type: "linkedin",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7533493530648981504/",
+    pubDate: "2026-12-01",
+    tags: ["MBSE", "Systems Engineering", "KI", "Softwarearchitektur"],
+    excerpt: "Der Versuch, Code aus dem Modell zu erzeugen, hat gezeigt, wo das Modell Schnittstellen zu ungenau beschreibt. Daraus erzeugte Prüfungen finden Fehler auf beiden Seiten: Code, der seinen Vertrag nicht einhält, und Lücken im Modell."
+  },
+  {
     title: "Sysli - Systems Engineering light - REConf 2025",
     type: "conference",
     downloadUrl: "/downloads/ReConf2025_Sysli_pitch_website.pdf",
@@ -41,6 +49,39 @@ const externalPublications: ExternalPublication[] = [
     excerpt: "Leichtgewichtiges Systems Engineering mit KI-Unterstützung: Methodenwissen abrufen statt erlernen, automatische Dokumentation, schrittweise Einführung - ohne Overhead, mit vollem Nutzen."
   }
 ];
+
+// LinkedIn-Sektion: Blog-Artikel mit LinkedIn-Status und reine LinkedIn-Beiträge, neueste zuerst
+interface LinkedinItem {
+  key: string;
+  title: string;
+  date: Date;
+  excerpt: string;
+  tags: string[];
+  linkedinUrl?: string;
+  blogSlug?: string;
+}
+
+const linkedinItems: LinkedinItem[] = [
+  ...linkedinPublished.map((post) => ({
+    key: post.slug,
+    title: post.data.title,
+    date: new Date(post.data.linkedinPostDate || post.data.pubDate),
+    excerpt: post.data.description,
+    tags: post.data.tags,
+    linkedinUrl: post.data.linkedinUrl,
+    blogSlug: post.slug,
+  })),
+  ...externalPublications
+    .filter((pub) => pub.type === 'linkedin')
+    .map((pub) => ({
+      key: pub.pubDate + '-' + pub.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
+      title: pub.title,
+      date: new Date(pub.pubDate),
+      excerpt: pub.excerpt,
+      tags: pub.tags,
+      linkedinUrl: pub.url,
+    })),
+].sort((a, b) => b.date.getTime() - a.date.getTime());
 
 const typeLabels: Record<string, string> = {
   linkedin: "LinkedIn",
@@ -135,38 +176,40 @@ function formatDate(date: Date | string): string {
           <span class="section-icon" set:html={typeIcons.linkedin}></span>
           LinkedIn
         </h2>
-        <p class="section-subtitle">Auf LinkedIn veröffentlichte Artikel ({linkedinPublished.length})</p>
+        <p class="section-subtitle">Auf LinkedIn veröffentlichte Artikel ({linkedinItems.length})</p>
 
         <div class="publications-list">
-          {linkedinPublished.map((post) => (
-            <article class="publication-card" data-testid={`linkedin-${post.slug}`}>
+          {linkedinItems.map((item) => (
+            <article class="publication-card" data-testid={`linkedin-${item.key}`}>
               <div class="publication-meta">
                 <span class="publication-type type-linkedin">LinkedIn</span>
-                <span class="publication-date">{formatDate(post.data.linkedinPostDate || post.data.pubDate)}</span>
+                <span class="publication-date">{formatDate(item.date)}</span>
               </div>
 
               <h3 class="publication-title">
-                {post.data.linkedinUrl ? (
-                  <a href={post.data.linkedinUrl} target="_blank" rel="noopener noreferrer">{post.data.title}</a>
+                {item.linkedinUrl ? (
+                  <a href={item.linkedinUrl} target="_blank" rel="noopener noreferrer">{item.title}</a>
                 ) : (
-                  <a href={`/blog/${post.slug}`}>{post.data.title}</a>
+                  <a href={`/blog/${item.blogSlug}`}>{item.title}</a>
                 )}
               </h3>
 
-              <p class="publication-excerpt">{post.data.description}</p>
+              <p class="publication-excerpt">{item.excerpt}</p>
 
               <div class="publication-tags">
-                {post.data.tags.map((tag: string) => (
+                {item.tags.map((tag) => (
                   <span class="tag">{tag}</span>
                 ))}
               </div>
 
               <div class="publication-actions">
-                <a href={`/blog/${post.slug}`} class="publication-link">
-                  Artikel lesen →
-                </a>
-                {post.data.linkedinUrl && (
-                  <a href={post.data.linkedinUrl} target="_blank" rel="noopener noreferrer" class="publication-link linkedin-link">
+                {item.blogSlug && (
+                  <a href={`/blog/${item.blogSlug}`} class="publication-link">
+                    Artikel lesen →
+                  </a>
+                )}
+                {item.linkedinUrl && (
+                  <a href={item.linkedinUrl} target="_blank" rel="noopener noreferrer" class="publication-link linkedin-link">
                     Auf LinkedIn →
                   </a>
                 )}

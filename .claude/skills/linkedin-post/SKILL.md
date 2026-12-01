@@ -75,6 +75,11 @@ linkedinUrl: 'https://www.linkedin.com/posts/...'
 2. darunter `**LinkedIn:** <url>`
 3. Weicht das Posting-Datum vom Dateinamen ab: Post-Datei und Asset-Ordner per `git mv` umbenennen,
    Pfade in `**Cover:**` und `recipe.json` anpassen. Danach findet grep den alten Namen nicht mehr.
+4. Auf der Website eintragen: in `src/pages/publikationen.astro` ein Objekt in `externalPublications`
+   mit `type: "linkedin"`, `title`, `url` (LinkedIn-Link), `pubDate` (Posting-Datum), `tags` und
+   `excerpt` (Kurze Antwort, ein bis zwei Sätze). Die LinkedIn-Sektion zeigt es mit Datum sortiert.
+5. Build, `npx playwright test tests/e2e/smoke.spec.ts -g Publikationen`, dann `npm run deploy`.
+   Danach dem User `https://siglochconsulting.de/publikationen` zur Indexierung nennen.
 
 ## Posts ohne Artikel
 
