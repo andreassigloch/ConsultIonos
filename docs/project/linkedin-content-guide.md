@@ -123,27 +123,32 @@ nachgeschoben werden (CR-016).
 - Passive Formulierungen
 - Anglizismen ohne Mehrwert
 
+### Detailtiefe und Knappheit
+
+**Obergrenze:** Der Artikel „SE-Modell und Code: Der Vertrag ist der Treffpunkt“
+(`channels/linkedin/2026-12-01-verbindungspunkte-modell-code.md`) ist das Maximum an Detail,
+auch für Leser aus dem Systems Engineering. Weitere Zahlen und offene Fragen kommen in den
+Abschnitt „Intern“ der Post-Datei, nicht in den Text.
+
+Regeln aus der Überarbeitung dieses Artikels (2026-12-01):
+
+| Regel | Vorher | Nachher |
+|---|---|---|
+| Der Einstieg nennt die Frage ausdrücklich. | „die Frage an meiner Anwendung zu messen“ | „zu messen, ob sich Code aus dem Modell erzeugen lässt“ |
+| Die Kurze Antwort nennt den Gewinn. Was nicht funktioniert hat, steht im Text. | „Code zu erzeugen ist wie erwartet wenig sinnvoll.“ | „Der Versuch hat gezeigt, wo mein Modell die Schnittstellen zu ungenau beschreibt.“ |
+| Ein Ergebnis nicht kleiner machen, als es ist. | „Sie melden Abweichungen zwischen Modell und Code.“ | „… finden Fehler auf beiden Seiten: Code, der seinen Vertrag nicht einhält, und Stellen, an denen das Modell Lücken hat.“ |
+| Über das Modell konstruktiv schreiben. | „das Modell ist falsch“ | „das Modell hat Lücken“ |
+| Nebenbemerkungen streichen. | „Ein Prüfwerkzeug, das in Softwareprojekten ohnehin läuft, …“ | „Ein Prüfwerkzeug …“ |
+| Empfehlungen auf die tragenden kürzen. | drei Empfehlungen | zwei Empfehlungen |
+| Den Begleittext so gründlich prüfen wie den Artikel. | „Der Invest in gute Schnittstellenberschreibungen Hat …“ | „Die Investition in gute Schnittstellenbeschreibungen hat …“ |
+| Die Quelle eines Konzepts steht als Fußnote. | — | „*Hintergrund: … Bertrand Meyer, „Design by Contract“ …*“ vor den Hashtags |
+
 ---
 
 ## Bildstil
 
-### Charakteristik
-- **KI-generiert:** Erkennbar, aber funktional
-- **Technisch-abstrakt:** Graphen, Netzwerke, Datenstrukturen
-- **Farbpalette:** Blau-Töne, Orange-Akzente, dunkle Hintergründe
-- **Stil:** Futuristisch, aber nicht kitschig
-
-### Typen
-1. **Konzeptbilder:** Abstrakte Darstellungen von Datenflüssen, Netzwerken
-2. **Persönliche Bilder:** Profilbild für Autorenzuordnung
-3. **Screenshots:** Echte Tool-Outputs, Code-Snippets
-4. **Infografiken:** Einfache Diagramme, Tabellen als Bild
-
-### Selbstironie bei Bildern
-```
-"P.S. Bilderstellung ist NICHT meine Kernkompetenz :-)"
-"Die Generierung eines Bildes 'Begeisterter Ingenieur mit kleiner Sorgenfalte' erspare ich mir"
-```
+Titelbilder und Begleitbilder entstehen als HTML und werden mit Playwright gerendert, mit
+Fußzeile und Logo. Farben, Formate und Muster: Skill `.claude/skills/linkedin-titelbild/SKILL.md`.
 
 ---
 

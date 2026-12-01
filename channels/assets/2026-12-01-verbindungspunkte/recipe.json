@@ -1,15 +1,15 @@
 {
   "motiv": "Cover Artikel Verbindungspunkte: links zwei Funktionen im Modell mit Ports, verbunden durch einen Fluss mit Vertrag NamenListe; rechts ein Codefenster mit dem daraus erzeugten Vertrag als Zod-Schema",
-  "quelle": "eigene HTML-Ausgangsfassung cover--src.html, Farben und Fußzeile mit logo-dunkel.svg aus CR-021 (Hintergrund #151515, Akzent #9BAA47); Vertragsbeispiel aus dem Artikel (Liste nicht leerer Namen, nicht negative Anzahl, 13 Testfälle)",
+  "quelle": "eigene HTML-Ausgangsfassung verbindungspunkte--src.html, Farben und Fußzeile mit logo-dunkel.svg aus CR-021 (Hintergrund #151515, Akzent #9BAA47); Vertragsbeispiel aus dem Artikel (Liste nicht leerer Namen, nicht negative Anzahl, 13 Testfälle)",
   "rechte": "eigene Grafik",
   "erstellt": "2026-11-30",
-  "reproduzieren": "npx playwright screenshot --viewport-size=1920,1080 --wait-for-timeout=1500 \"file://$PWD/channels/assets/2026-12-01-verbindungspunkte/cover--src.html\" channels/assets/2026-12-01-verbindungspunkte/cover-1920x1080.png",
+  "reproduzieren": "npx playwright screenshot --viewport-size=1920,1080 --wait-for-timeout=1500 \"file://$PWD/channels/assets/2026-12-01-verbindungspunkte/verbindungspunkte--src.html\" channels/assets/2026-12-01-verbindungspunkte/verbindungspunkte--li-16x9.png",
   "alt": "Links unter der Überschrift Modell zwei Kästen: Namen erfassen und Bericht erstellen. Ein Pfeil verbindet ihre Anschlüsse, auf dem Pfeil sitzt der Vertrag NamenListe. Eine gestrichelte Linie mit der Aufschrift erzeugt führt nach rechts zu einem Codefenster unter der Überschrift Realisierung. Es zeigt den Vertrag als Code: eine Liste nicht leerer Namen und eine nicht negative Anzahl. Darunter: 13 Testfälle erzeugt, 0 Abweichungen. Fußzeile: Logo Sigloch Consulting links, siglochconsulting.de rechts.",
   "verwendet_in": [
     "channels/linkedin/2026-12-01-verbindungspunkte-modell-code.md"
   ],
   "varianten": [
-    "cover-1920x1080.png",
-    "cover--src.html"
+    "verbindungspunkte--li-16x9.png",
+    "verbindungspunkte--src.html"
   ]
 }

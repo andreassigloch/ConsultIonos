@@ -38,6 +38,7 @@ Der Artikel ist zugleich das Register: Er trägt `linkedinStatus`, `linkedinPost
 assets/<JJJJ-MM-TT>-<motiv-slug>/
 ├── recipe.json
 ├── <motiv>--li-4x5.png       LinkedIn Hochformat   1080×1350
+├── <motiv>--li-16x9.png      LinkedIn-Artikel-Cover 1920×1080
 ├── <motiv>--li-4x5-<n>.png   Karussell-Seite n     1080×1350
 ├── <motiv>--li-doc.pdf       Karussell als Dokument-Post
 ├── <motiv>--li-1x1.png       LinkedIn quadratisch  1080×1080
@@ -48,7 +49,8 @@ assets/<JJJJ-MM-TT>-<motiv-slug>/
 trennt Motiv von Variante. Kanal-Kürzel: `li` LinkedIn · `src` Ausgangsfassung.
 
 Ein Motiv, ein Ordner. Eine neue Größe desselben Motivs ist eine **Variante**, kein neues Motiv.
-Der Ordner trägt das Erstelldatum vorn (`erstellt` aus der `recipe.json`).
+Der Ordner trägt das Posting-Datum vorn, wie die Post-Datei. Verschiebt sich das Posting, werden
+Ordner und Post-Datei umbenannt. `erstellt` in der `recipe.json` bleibt das Erstelldatum.
 
 ### `recipe.json`
 

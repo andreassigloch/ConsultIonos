@@ -1,26 +1,29 @@
 ---
 name: linkedin-post
-description: "LinkedIn-Post generieren aus Blog-Artikeln mit linkedinStatus 'planned'. Verwenden bei: LinkedIn-Post erstellen, LinkedIn-Content, nach Artikel-Erstellung."
-allowed-tools: Read, Grep, Glob, Write, Edit, Bash(npm run linkedin:prepare*), Bash(npm run linkedin:post*), Bash(open*)
+description: "LinkedIn-Post oder LinkedIn-Artikel erstellen: aus Blog-Artikeln mit linkedinStatus 'planned' oder direkt als Post-Datei, mit Titelbild, Textprüfung und Nacharbeit nach dem Posten. Verwenden bei: LinkedIn-Post erstellen, LinkedIn-Artikel, LinkedIn-Content, nach Artikel-Erstellung, geposted."
+allowed-tools: Read, Grep, Glob, Write, Edit, Bash(npm run linkedin:prepare*), Bash(npm run linkedin:post*), Bash(open*), Bash(git mv*), Bash(npx playwright screenshot*)
 ---
 
 # LinkedIn Post Generator
 
 Generiert LinkedIn-Posts aus Blog-Artikeln mit `linkedinStatus: 'planned'`.
 
-Tonalität und Beitragstypen: [docs/project/linkedin-content-guide.md](../../../docs/project/linkedin-content-guide.md).
+Tonalität, Detailtiefe und Beitragstypen: [docs/project/linkedin-content-guide.md](../../../docs/project/linkedin-content-guide.md).
 Ablage und Bildschema: [channels/README.md](../../../channels/README.md).
+Titelbild: Skill `linkedin-titelbild`.
 
 ## Ablauf
 
 1. Vorschau ohne Schreibzugriff: `npm run linkedin:post`
 2. `npm run linkedin:prepare` ausführen — schreibt je Artikel `channels/linkedin/YYYY-MM-DD-slug.md`
    und setzt den Artikel auf `linkedinStatus: 'published'` mit `linkedinPostDate`
-3. **Post-Text prüfen** gegen den Content Guide. Der Generator nimmt die ersten Absätze des
-   Artikels; das ist ein Entwurf, kein fertiger Post
-4. Dem User die generierte Datei zeigen
-5. Begleitbild im Finder anzeigen: `open -R <bildpfad>`
-6. LinkedIn-Posting-Seite öffnen: `open "https://www.linkedin.com/feed/?shareActive=true"`
+3. **Post-Text prüfen** gegen den Content Guide, Abschnitt „Detailtiefe und Knappheit“. Der
+   Generator nimmt die ersten Absätze des Artikels; das ist ein Entwurf, kein fertiger Post
+4. **Titelbild** mit dem Skill `linkedin-titelbild` erzeugen. Kein Post ohne Bild, kein Bild ohne
+   Fußzeile mit Logo
+5. Dem User die generierte Datei zeigen
+6. Begleitbild im Finder anzeigen: `open -R <bildpfad>`
+7. LinkedIn-Posting-Seite öffnen: `open "https://www.linkedin.com/feed/?shareActive=true"`
 
 `linkedin:prepare` schreibt das Frontmatter sofort um. Nicht „zum Testen" ausführen.
 
@@ -33,20 +36,18 @@ Ablage und Bildschema: [channels/README.md](../../../channels/README.md).
   Kommentar": ein geplanter Post nimmt keinen Kommentar mit, der Kommentar müsste nach der
   Veröffentlichung von Hand nachgeschoben werden (Entscheidung Andreas 2026-10-03 für
   siglochimmo, hier übernommen).
+- **Quelle eines Konzepts** als kursive Fußnote vor den Hashtags: „*Hintergrund: … Autor, Werk, Jahr.*“
 
-## Begleitbild
+## LinkedIn-Artikel statt Post
 
-Jeder Post braucht ein Bild. Formate und Muster liegen unter `channels/assets/`:
+Über 3.000 Zeichen wird es ein Artikel („Artikel schreiben“). Die Post-Datei enthält dann:
 
-| Beitragstyp | Muster | Format |
-|---|---|---|
-| Praxisbeitrag | `_vorlagen/vorlage-praxisfall--li-4x5.png` (hell, Diagramm + Kernsatz) | 1080×1350 |
-| These / Fachbeitrag | `_vorlagen/vorlage-statement--li-4x5.png` (dunkel, zwei Zeilen) | 1080×1350 |
-| Szene, Pointe | Figur Andreas Rossi aus `_vorlagen/vorlage-figur-andreas-rossi--src.html`: `<defs>` kopieren, Pose per `<use>` setzen, Beispiel `2026-10-23-agent-klippe/` | 1080×1350 |
-| Mehrstufige Erklärung | Karussell wie `2026-10-11-fmea-karussell/`, als PDF-Dokument-Post | 1080×1350 je Seite |
+- Kopf: `**Beitragstyp:**`, `**Zielgruppe:**`, `**Status:**`, `**Cover:**` (1920×1080)
+- Abschnitt „Einfügen in LinkedIn“ mit den Schritten Cover, Titel, Text aus der Markdown-Vorschau
+- Abschnitte „Titel“, „Artikeltext“, „Begleittext beim Teilen“
+- Abschnitt „Intern — nicht veröffentlichen“ für Zahlen und offene Fragen, die nicht in den Text gehören
 
-Ein fertiges Bild bekommt einen Motiv-Ordner `channels/assets/<JJJJ-MM-TT>-<motiv-slug>/` mit
-`recipe.json`; `verwendet_in` nennt die Post-Datei und den Artikel.
+Muster: `channels/linkedin/2026-12-01-verbindungspunkte-modell-code.md`.
 
 ## Neuen Artikel für LinkedIn vorbereiten
 
@@ -62,11 +63,18 @@ hashtags:                             # optional, sonst aus series und tags
 
 ## Nach dem Posten
 
-`linkedinStatus` und `linkedinPostDate` setzt das Script. Von Hand bleibt:
+**Post aus Blog-Artikel:** `linkedinStatus` und `linkedinPostDate` setzt das Script. Von Hand bleibt:
 
 ```yaml
 linkedinUrl: 'https://www.linkedin.com/posts/...'
 ```
+
+**Post ohne Artikel:** in der Post-Datei von Hand
+
+1. `**Status:** veröffentlicht am TT.MM.JJJJ`
+2. darunter `**LinkedIn:** <url>`
+3. Weicht das Posting-Datum vom Dateinamen ab: Post-Datei und Asset-Ordner per `git mv` umbenennen,
+   Pfade in `**Cover:**` und `recipe.json` anpassen. Danach findet grep den alten Namen nicht mehr.
 
 ## Posts ohne Artikel
 
