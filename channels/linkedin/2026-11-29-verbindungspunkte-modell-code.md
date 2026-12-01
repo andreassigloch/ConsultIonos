@@ -22,9 +22,9 @@ SE-Modell und Code: Der Vertrag ist der Treffpunkt
 
 ## Artikeltext
 
-Andreas Graf schreibt in seinem Artikel „Model Driven Software“: Nutze das Sprachmodell, um den Generator zu schreiben, nicht als Generator. Das war der Anstoß, die Frage an meiner eigenen Anwendung für Modellierung und Code zu messen. Das Ergebnis war ein anderes als erwartet.
+Andreas Graf schreibt in seinem Artikel „Model Driven Software“: Nutze das Sprachmodell, um den Generator zu schreiben, nicht als Generator. Das war der Anstoß, die Frage, ob sich Code aus dem Modell erzeugen lässt, an meiner eigenen Anwendung für Modellierung und Code zu messen. Das Ergebnis war ein anderes als erwartet.
 
-**Kurze Antwort:** Code aus dem Modell zu erzeugen ist wie erwartet wenig sinnvoll. Der Versuch hat aber gezeigt, wo mein Modell die Schnittstellen zu ungenau beschreibt. Heute erzeuge ich aus dem Modell eine genaue, maschinenlesbare Schnittstellenbeschreibung und daraus Prüfungen. Sie melden Abweichungen zwischen Modell und Code bei jeder Änderung.
+**Kurze Antwort:** Der Versuch hat gezeigt, wo mein Modell die Schnittstellen zu ungenau beschreibt. Jetzt erzeuge ich aus dem Modell eine genaue, maschinenlesbare Schnittstellenbeschreibung und lasse daraus Prüfungen generieren. Sie laufen bei jeder Änderung und finden Fehler auf beiden Seiten: Code, der seinen Vertrag nicht einhält, und Stellen, an denen das Modell Lücken hat.
 
 ### Der Aufbau
 
@@ -51,7 +51,7 @@ Die Antwort waren neue Regeln für das Modell. Zwei Beispiele:
 - Der Vertrag am Eingang beschreibt alles, was eine Funktion bekommt, nicht nur einen Teil davon.
 - Ein Fehlerfall bekommt einen eigenen Vertrag.
 
-Aus dem so geschärften Modell erzeuge ich jetzt eine genaue Schnittstellenbeschreibung. Sie hält für jede Funktion fest, was sie bekommt und was sie liefert. Ein Prüfwerkzeug, das in Softwareprojekten ohnehin läuft, vergleicht den Code damit. Wie der Agent den Code schreibt, bleibt ihm überlassen. Ob er die Zusage einhält, prüft die Maschine deterministisch.
+Aus dem so geschärften Modell erzeuge ich jetzt eine genaue Schnittstellenbeschreibung. Sie hält für jede Funktion fest, was sie bekommt und was sie liefert. Ein Prüfwerkzeug vergleicht den Code damit. Wie der Agent den Code schreibt, bleibt ihm überlassen. Ob er die Zusage einhält, prüft die Maschine deterministisch.
 
 Die Beschreibung berührt den Code nicht und wird bei jedem Testlauf neu aus dem Modell erzeugt und mit der gespeicherten Fassung verglichen. Weicht sie vom Modell ab, fällt das sofort auf.
 
@@ -70,20 +70,20 @@ Ob diese Tests greifen, habe ich mit 48 absichtlich eingebauten Fehlern gemessen
 
 Wichtiger als die Quote: Was die erzeugten Tests nicht finden, ließ sich vorher sagen und damit gezielt ergänzen. **Was eine deterministische Prüfung nicht sieht, lässt sich angeben. Was eine KI beim nächsten Lauf übersieht, weiß niemand vorher.**
 
-
 ### Was heißt das für Teams, die mit KI entwickeln?
 
 Die naheliegende Idee ist: Das Modell erzeugt den Code, die KI füllt die Lücken. Das spart wenig.
 
-Gelohnt hat sich die Umkehrung. Die KI schreibt den Code frei, das Modell liefert die Zusagen, und eine Maschine prüft sie bei jeder Änderung. Daraus folgen drei Empfehlungen:
+Gelohnt hat sich die Umkehrung. Die KI schreibt den Code frei, das Modell liefert die Zusagen, und eine Maschine prüft sie bei jeder Änderung. Daraus folgen zwei Empfehlungen:
 
-1. **In die Schnittstellenbeschreibung investieren, nicht in Codegeneratoren.** Sie gehört ohnehin zur Spezifikation.
+1. **In die Schnittstellenbeschreibung investieren.** Sie gehört ohnehin zur Spezifikation. Nicht nur für Code.
 2. **Prüfungen erzeugen lassen, keinen Produktcode.** Sie bleiben gültig, egal wer den Code später ändert, Mensch oder Agent.
-3. **Damit rechnen, dass das Modell besser wird.** Ein Teil der gemeldeten Abweichungen liegt im Modell, nicht im Code.
 
 Als Merksatz: **Ein Verbindungspunkt lohnt, wenn er ohnehin zur Spezifikation gehört und eine Maschine gegen ihn prüfen kann.**
 
 Wo verbindet ihr Modell und Code, und was hat es euch gebracht?
+
+*Dazu gibt es theoretischen Hintergrund: Die Idee, Schnittstellen als Vertrag zu beschreiben, stammt von Bertrand Meyer. Er nannte sie „Design by Contract“: Object-Oriented Software Construction, Prentice Hall, 1988.*
 
 \#MBSE #SystemsEngineering #KI #FitForAI #Softwarearchitektur
 
@@ -92,7 +92,7 @@ Wo verbindet ihr Modell und Code, und was hat es euch gebracht?
 ```
 SE-Modell und Code: Der Vertrag ist der Treffpunkt
 
-Kurze Antwort: Erzeugter Code lohnt kaum. Der Versuch hat aber die Schnittstellenbeschreibung im Modell verbessert. Daraus entstehen Prüfungen, die Abweichungen zwischen Modell und Code bei jeder Änderung melden.
+Kurze Antwort: Die Investition in gute Schnittstellenbeschreibungen hat Modell und Code verbessert und die Drift zwischen beiden verringert.
 
 Wo verbindet ihr Modell und Code, und was hat es euch gebracht?
 
