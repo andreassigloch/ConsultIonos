@@ -1,0 +1,15 @@
+{
+  "motiv": "Praxisfall „17 zu 0.“: 48 eingebaute Fehler als Raster, aufgeteilt in fanden beide, nur Generator, nur Agent, keiner",
+  "quelle": "eigene HTML-Ausgangsfassung struktur-in-zahlen--src.html im Stil des Musters 2026-11-09-sicher-mit-ki (Vorlage praxisfall); Zahlen aus dem Beitragstext channels/linkedin/2026-11-28-struktur-in-zahlen.md (Thema 6 im Themenpool)",
+  "rechte": "eigene Grafik",
+  "erstellt": "2026-12-01",
+  "reproduzieren": "npx playwright screenshot --viewport-size=1080,1350 --wait-for-timeout=1500 \"file://$PWD/channels/assets/2026-11-28-struktur-in-zahlen/struktur-in-zahlen--src.html\" channels/assets/2026-11-28-struktur-in-zahlen/struktur-in-zahlen--li-4x5.png",
+  "alt": "Grafik mit Titel „17 zu 0.“ Darunter: 48 eingebaute Fehler in 20 Verträgen. Einen Testsatz schrieb mein KI-Agent, einen erzeugte ein Generator aus derselben Spezifikation. Ein Raster aus 48 Kacheln: 27 hellgrün, fanden beide; 17 dunkelgrün, fand nur der Generator; 4 gestrichelt, fand keiner. Die Legende nennt dazu 0, fand nur der Agent. Darunter: Generator 44 von 48, Agent 27 von 48. Schlusssatz: Was sich ableiten lässt, soll nicht generiert werden. Fußzeile mit Logo Sigloch Consulting, Struktur vor KI, und siglochconsulting.de.",
+  "verwendet_in": [
+    "channels/linkedin/2026-11-28-struktur-in-zahlen.md"
+  ],
+  "varianten": [
+    "struktur-in-zahlen--li-4x5.png",
+    "struktur-in-zahlen--src.html"
+  ]
+}

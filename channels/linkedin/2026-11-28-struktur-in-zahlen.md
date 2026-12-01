@@ -2,9 +2,10 @@
 
 **Eigene Seite:** keine — kein Blogartikel, die Zahlen stehen nur hier
 **Beitragstyp:** Praxisbeitrag (Post, ~1.600 Zeichen)
-**Status:** Entwurf, nicht veröffentlicht
+**Status:** fertig, nicht veröffentlicht — erst nach dem Artikel vom 01.12. posten (Teaser)
+**Strang:** A — Struktur und Grundierung vor Statistik (Thema 6)
 **Anschluss:** Zahlen zum Artikel vom 25.11.2026 („Wo endet die Skalierung des KI-Einsatzes im MBSE?")
-**Bild:** fehlt noch — Vorlage `_vorlagen/vorlage-praxisfall--li-4x5.png` (1080×1350), Kernsatz „17 zu 0"
+**Bild:** `channels/assets/2026-11-28-struktur-in-zahlen/struktur-in-zahlen--li-4x5.png` (1080×1350), Alt-Text in `recipe.json`
 **Zahlenbasis:** eine einzige — 48 eingebaute Fehler in 20 Verträgen. Keine weiteren Bezugsgrössen in den Text.
 
 ## Hook

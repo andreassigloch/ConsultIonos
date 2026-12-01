@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<title>17 zu 0</title>
+<style>
+@font-face{font-family:'Poppins';font-weight:400;src:url('../../../node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2')}
+@font-face{font-family:'Poppins';font-weight:500;src:url('../../../node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url('../../../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2')}
+:root{--bg:#F8F8F6;--fg:#151515;--fg2:#4A4A4A;--fg3:#6B6B6B;--gruen:#68780E;--gruen50:#F5F6F0;--gruen100:#E6E9D1;--gruen200:#CDD4A3;--rand:#E2E8F0}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:'Poppins',sans-serif}
+.wrap{width:1080px;height:1350px;box-sizing:border-box;padding:84px 72px 56px;display:flex;flex-direction:column}
+.kicker{font-size:18px;letter-spacing:.32em;color:var(--gruen);font-weight:500}
+h1{margin:14px 0 0;font-size:58px;line-height:1.12;font-weight:600;letter-spacing:-.01em}
+.lead{margin:20px 0 0;font-size:24px;line-height:1.5;color:var(--fg2)}
+.raster{margin-top:64px;display:grid;grid-template-columns:repeat(12,66px);gap:10px;justify-content:start}
+.raster i{display:block;width:66px;height:66px;border-radius:10px}
+.raster i.b{background:var(--gruen200)}.raster i.g{background:var(--gruen)}.raster i.x{background:#fff;border:2px dashed #B8BEC6;box-sizing:border-box}
+.legende{margin-top:40px;display:grid;grid-template-columns:repeat(2,1fr);gap:22px 32px}
+.leg{display:grid;grid-template-columns:30px 1fr;gap:16px;align-items:center;font-size:22px;color:var(--fg2)}
+.leg i{display:block;width:30px;height:30px;border-radius:7px}
+.leg b{font-size:30px;color:var(--fg);font-weight:600;margin-right:10px}
+.leg.null b{color:var(--gruen)}
+.summe{margin-top:30px;font-size:22px;color:var(--fg3)}
+.statement{margin-top:auto;font-size:30px;font-weight:600;line-height:1.3}
+.statement span{color:var(--gruen)}
+footer{margin-top:44px;border-top:1px solid var(--rand);padding-top:30px;display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:14px}
+.logo img{height:52px}
+.logo small{display:block;font-size:15px;color:var(--fg3);margin-top:2px}
+footer .url{font-size:21px;color:var(--fg2)}
+h1{font-size:112px;line-height:1.05;margin-top:18px}
+.raster{margin-top:72px;grid-template-columns:repeat(12,68px);gap:10px}
+.raster i{width:68px;height:68px}
+.statement{font-size:36px}
+.legende{margin-top:48px;gap:26px 32px}
+.leg{font-size:24px}
+.summe{margin-top:36px;font-size:24px}
+</style></head>
+<body><div class="wrap">
+<div class="kicker">PRAXISFALL</div>
+<h1>17 zu 0.</h1>
+<p class="lead">48 eingebaute Fehler in 20 Verträgen. Einen Testsatz schrieb mein KI-Agent, einen erzeugte ein Generator aus derselben Spezifikation.</p>
+<div class="raster"><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i></div>
+<div class="legende">
+  <div class="leg"><i style="background:#CDD4A3"></i><span><b>27</b>fanden beide</span></div>
+  <div class="leg"><i style="background:#68780E"></i><span><b>17</b>fand nur der Generator</span></div>
+  <div class="leg null"><i style="background:#fff;border:2px solid #68780E;box-sizing:border-box"></i><span><b>0</b>fand nur der Agent</span></div>
+  <div class="leg"><i style="background:#fff;border:2px dashed #B8BEC6;box-sizing:border-box"></i><span><b>4</b>fand keiner</span></div>
+</div>
+<p class="summe">Generator 44 von 48 · Agent 27 von 48</p>
+<p class="statement">Was sich ableiten lässt, <span>soll nicht generiert werden.</span></p>
+<footer>
+  <div class="logo"><img src="../../../public/images/logo.svg" alt="Sigloch Consulting"><small>Struktur vor KI.</small></div>
+  <span class="url">siglochconsulting.de</span>
+</footer>
+</div></body></html>
