@@ -2,7 +2,7 @@
 
 **Eigene Seite:** keine — kein Blogartikel, die Zahlen stehen nur hier
 **Beitragstyp:** Praxisbeitrag (Post, rund 2.400 Zeichen, Grenze 3.000)
-**Status:** fertig, nicht veröffentlicht — erst nach dem Artikel vom 01.12. posten (Teaser)
+**Status:** verworfen am 2026-12-01. Grund: Die Kernzahlen (44 zu 27, keinen Fehler fand nur der Agent) stehen schon im Artikel vom 01.12.; nach „Skalierung“ (25.11.) und „Verbindungspunkte“ (01.12.) bringt der Beitrag wenig Neues (Entscheidung des Autors, Auftrag A5).
 **Strang:** A — Struktur und Grundierung vor Statistik (Thema 6)
 **Anschluss:** Zahlen zum Artikel vom 01.12.2026 („SE-Modell und Code: Der Vertrag ist der Treffpunkt“), dort nur die Summe 44 zu 27
 **Bild:** `channels/assets/2026-11-28-struktur-in-zahlen/struktur-in-zahlen--li-4x5.png` (1080×1350), Alt-Text in `recipe.json`

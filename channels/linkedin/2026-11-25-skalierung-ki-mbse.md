@@ -2,7 +2,8 @@
 
 **Eigene Seite:** keine
 **Beitragstyp:** Artikel (LinkedIn → „Artikel schreiben“), kein Beitrag: Text hat ~4.000 Zeichen, Beitrag erlaubt 3.000
-**Status:** Entwurf, nicht veröffentlicht
+**Status:** veröffentlicht am 25.11.2026 (Datum laut LinkedIn-Export `quelltext.md`; vom Autor am 01.12. bestätigt, Link nicht erfasst)
+**Strang:** A — Struktur und Grundierung vor Statistik
 **Cover:** `channels/assets/2026-11-25-skalierung-ki-mbse/cover-1920x1080.png` (1920×1080, passt für Artikel-Cover)
 **Quelltext:** `channels/assets/2026-11-25-skalierung-ki-mbse/quelltext.md`
 
